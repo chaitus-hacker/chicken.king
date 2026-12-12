@@ -1,0 +1,10 @@
+{
+  "name": "Bismillah Fresh Chicken Center",
+  "short_name": "Bismillah Chicken",
+  "description": "Fresh chicken delivery in Madinaguda, Hyderabad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf4",
+  "theme_color": "#9d1d28",
+  "icons": []
+}
